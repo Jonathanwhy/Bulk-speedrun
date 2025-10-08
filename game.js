@@ -5,7 +5,7 @@ kaboom({
  background: [0, 100, 200],
 });
 
-setGravity(800);
+setGravity(0);
 
 // Load a player sprite
 loadSprite("apple", "https://kaboomjs.com/sprites/apple.png");
